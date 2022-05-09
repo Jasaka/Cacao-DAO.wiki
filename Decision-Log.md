@@ -4,14 +4,16 @@
     - Reputation (only after everything works)
 - Townsquare
     - Specifications of shared goals
+- Product Management
+    - Community-voted committee
 
 ### Functional Components
-- Product Management
-    - Create Proposals
-- DAO Treasury (?)
-    - Quadratic Funding for Proposals?
+- Idea Incubator
+    - Create Proposals (final)
 - Consensus
     - Quadratic Voting
+- DAO Treasury (?)
+    - Quadratic Funding of Proposals
 
 
 ---
