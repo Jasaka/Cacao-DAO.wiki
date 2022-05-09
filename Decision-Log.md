@@ -1,7 +1,7 @@
 ## Currently in need of Research
-- Mocking/Testing Blockchains without transaction costs
-- Optimal Sidechains for transactions
-- 
+- [ ] Mocking/Testing Blockchains without transaction costs
+- [ ] Optimal Sidechains for transactions
+
 
 ## Project Scope
 ### Dev purposes only, no functionality, hardcoded
