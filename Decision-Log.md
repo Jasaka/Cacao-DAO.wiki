@@ -5,14 +5,14 @@
 - Townsquare
     - Specifications of shared goals
 - Product Management
-    - Community-voted committee
+    - Committee
 
 ### Functional Components
 - Idea Incubator
     - Create Proposals (final)
 - Consensus
     - Quadratic Voting
-- DAO Treasury (?)
+- DAO Treasury (optional)
     - Quadratic Funding of Proposals
 
 
