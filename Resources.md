@@ -41,3 +41,4 @@ and account balances are stored in a big table in the EVM; they are a part of th
 ## Further Reading
 - [Intro to Ethereum](https://ethereum.org/en/developers/docs/intro-to-ethereum/)
 - [Blockchain, an enabling technology for transparent and accountable decentralized public participatory GIS](https://www.researchgate.net/figure/Traditional-web-application-architecture-vs-DApp-architecture_fig2_342343000)
+- [Quadratic Voting/Funding](https://vitalik.ca/general/2019/12/07/quadratic.html)
