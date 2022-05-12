@@ -42,3 +42,77 @@ Later implementations:
 - ID
     - Domain Expertise
     - Personality Traits
+
+
+***
+
+
+### Initial System Architecture
+
+API
+
+	- users
+		- id
+		- username
+		- password
+		- tokenAmount
+	- proposals
+		- id
+		- title
+		- description
+		- predictedCost*
+		- upvotes
+		- downvotes
+		- current hash
+	- productManagers
+		- userId
+	- versionHistory
+		- id
+		- proposalId
+		- hash
+	- proposalFlags
+		- id
+		- proposalId
+		- flagMessage
+		- flagAuthor*
+		
+
+Arweave
+
+- 	Data
+  - JSON of proposal versions including hash
+		
+Ethereum
+
+  - Smart Contracts
+    - Quadratic Funding Algorithm
+  - Data
+    - Hashes of final proposals
+  - Ethereum Sidechain
+    - Smart Contracts
+      - Quadratic Voting
+
+
+
+***
+
+### Initial Tech Stack
+
+- Client
+  - React
+  - TailwindCSS
+  - TypeScript
+  - Drizzle (?)
+- Server
+  - Node
+  - TypeScript
+- Blockchain Data Storage
+  - Arweave
+  - Ethereum
+- Smart Contracts
+  - Solidity
+- Dev Env
+  - Ganache
+  - Truffle
+  - Metamask
+  - Arweave TestNet 
