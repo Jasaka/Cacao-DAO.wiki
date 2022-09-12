@@ -24,7 +24,10 @@ Exisiting Community members:
 
 > During development, we realized that coco's community structure differs from the core target group of ours: crowdfunded & decentralized governed structures. Judicial legislation and university rules turned out to be unsuitable to serve as testing grounds. 
 
-Due to pragmatic reasons, we decided to refactor the user authentication of the API so we don't commit to our errors for too long. This is why we'll deprecate the API routes in the upcoming iterations and utilize web3's native client-side authentication methods with the [Metamask wallet](https://metamask.io/). 
+We had to make large design and technical trade-offs while trying to tailor to this target group. Mainly for scalability and accessibility. User Authentication without wallets. This would have meant that the treasury has to be centralized behind an API. A maximalist approach to minimizing on-boarding effort from the user sides started accumulating technical debt quickly. So we dropped this approach and moved on with searching for early-adopters for a better penetrate this newly emerging field of DeGov.
+
+
+Due to pragmatic reasons, we decided to refactor the user authentication of the API so we don't commit to our errors for too long. This is why we'll deprecate the API routes in the upcoming iterations and utilize web3's native client-side authentication methods with the [Metamask wallet](https://metamask.io/). This sets the first step to moving towards proper tustlessness in a controlled way.
 
 
 Later implementations:
