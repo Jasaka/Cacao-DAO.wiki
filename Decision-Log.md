@@ -1,4 +1,4 @@
-## Project Scope
+## Project Make 2 Scope
 ### Dev purposes only, no functionality, hardcoded
 - ~~ID~~
     - ~~Reputation (only after everything works)~~
