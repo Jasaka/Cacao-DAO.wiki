@@ -10,12 +10,12 @@ Dockerized ethereum Testchain, maybe Arweave Testchain if necessary
 Funnel Main Page (if signed out)
 - Sign in via existing Wallet / Help setting up a wallet, then sign in
 - User Management (API)(token)(personhood)(skip)(kick)(pünktchen)
-- ... user profile settings
+- user profile settings*
 
 Proposal
 - saved on arweave, way to view arweave proposals
-- ... versioning
-- ... flagging
+- versioning*
+- flagging*
 	
 Voting
 - start voting period (percentage of users)
@@ -23,12 +23,15 @@ Voting
 - end voting (time/percentage of users)
 	
 Funding
-- ... start funding
-- ... wire funding smartcontract
+- start funding*
+- wire funding smartcontract*
 
 Documentation
 - End User
 - Developer
-- ... ClickDummy/
+- ClickDummy of FULL workflow*
 
 Define USP
+
+~~~
+* scope extra, might not be reached
