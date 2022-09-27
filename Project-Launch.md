@@ -9,7 +9,7 @@ Dockerized ethereum Testchain, maybe Arweave Testchain if necessary
 
 Funnel Main Page (if signed out)
 - Sign in via existing Wallet / Help setting up a wallet, then sign in
-- User Management (API)(token)(personhood)(skip)(kick)(pünktchen)
+- User Management (API, token, personhood)
 - user profile settings*
 
 Proposal
