@@ -16,20 +16,22 @@ Proposal
 - saved on arweave, way to view arweave proposals
 - versioning*
 - flagging*
+  - Flag review*
 	
 Voting
-- start voting period (percentage of users)
+- start voting round 
+  - Time-bound (fixed-length) & phased
 - wire smart contract
 - end voting (time/percentage of users)
 	
 Funding
 - start funding*
-- wire funding smartcontract*
+- wire funding smart contract*
 
 Documentation
 - End User
 - Developer
-- ClickDummy of FULL workflow*
+- Click-Dummy of FULL workflow*
 
 Define USP
 
