@@ -1,11 +1,21 @@
-# Decision Log
+# Scope
 
-## Technical Setup
-Port to Next.js
+## Already accomplished during Project Make 2
+- Tried out Ganache as Ethereum testchain
+- Added support for Arweave and tried out saving into a blockweave
+- Added a client leveraging TypeScript, React and Tailwind
+- Added a server leveraging PostgreSQL, Express, Node, Arweave
 
-Dockerized ethereum Testchain, maybe Arweave Testchain if necessary
+## Scope for Project Launch
 
-## Platform for one fictual dOrg
+### Technical Setup
+- Port the Client/Server architecture to Next.js
+- Dockerized 
+  - ethereum Testchain
+  - database with migrations
+  - Arweave Testchain if necessary (or 10€ in Arweave)
+
+### Platform for one fictual dOrg
 
 Funnel Main Page (if signed out)
 - Sign in via existing Wallet / Help setting up a wallet, then sign in
