@@ -36,8 +36,8 @@ User
 Proposal
 - saved on arweave, way to view arweave proposals
 - editing of proposals
-- versioning of proposals*
-- flagging of proposals*
+- versioning of proposals
+- flagging of proposals
   - flag review*
 	
 Voting
@@ -48,8 +48,8 @@ Voting
   - time/percentage of users
 
 Funding*
-- start funding*
-- wire funding smart contract*
+- start funding
+- wire funding smart contract
 
 ### Documentation
 - For End User (in App)
