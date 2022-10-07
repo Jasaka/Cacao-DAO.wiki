@@ -24,21 +24,31 @@ Main Page
 - Funnel Main Page (if signed out)
   - Sign Up (Using a Wallet / Help setting up a wallet)
   - Sign In (via existing Wallet)
-  - Interesting/Current projects  
+  - Interesting/Current projects
+- Town Square (if signed in)
+  - Current Votings in session
+  - Current Proposals
+  - Recent Flags for personal proposals
 
 User
-- User Management
+- User Auth Management
   - Auth for Client
-  - Proof of Personhood
+  - Proof of Personhood*
   - API/Wallet interface
 - User profile settings*
+  - Profile Picture
+  - Bio
+  - Display Name
+  - Deletion
+
 
 Proposal
-- saved on arweave, way to view arweave proposals
+- saved on arweave including a way to access the arweave proposal
 - editing of proposals
-- versioning of proposals
+  - versioning of proposals on edit
 - flagging of proposals
   - flag review*
+    - users can vote-out proposals which are flagged if a sufficient amount of users agree
 	
 Voting
 - a way to start voting rounds 
@@ -48,13 +58,14 @@ Voting
   - time/percentage of users
 
 Funding*
-- start funding
-- wire funding smart contract
+- start funding round
+- smart contract for funding
 
 ### Documentation
 - For End User (in App)
 - For Developer (Docs)
-- Click-Dummy of FULL workflow*
+- Defined USP
+- Click-Dummy of FULL workflow including fully out of scope future options*
 - Defined USP
 ~~~
 * = scope extra, might not be reached
