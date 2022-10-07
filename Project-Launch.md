@@ -20,7 +20,7 @@
 
 ### Platform for one fictual dOrg
 
-Main Page
+Landing Page
 - Funnel Main Page (if signed out)
   - Sign Up (Using a Wallet / Help setting up a wallet)
   - Sign In (via existing Wallet)
