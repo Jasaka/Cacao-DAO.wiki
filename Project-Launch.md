@@ -1,7 +1,7 @@
 # Scope
 
 ## Already accomplished during Project Make 2
-- Tried out Ganache as Ethereum testchain
+- Tried out Ganache as Ethereum testenv provider
 - Added support for Arweave and tried out saving into a blockweave
 - Added a client leveraging TypeScript, React and Tailwind
 - Added a server leveraging PostgreSQL, Express, Node, Arweave
@@ -20,33 +20,41 @@
 
 ### Platform for one fictual dOrg
 
-Funnel Main Page (if signed out)
-- Sign in via existing Wallet / Help setting up a wallet, then sign in
-- User Management (API, token, personhood)
-- user profile settings*
+Main Page
+- Funnel Main Page (if signed out)
+  - Sign Up (Using a Wallet / Help setting up a wallet)
+  - Sign In (via existing Wallet)
+  - Interesting/Current projects  
+
+User
+- User Management
+  - Auth for Client
+  - Proof of Personhood
+  - API/Wallet interface
+- User profile settings*
 
 Proposal
 - saved on arweave, way to view arweave proposals
-- versioning*
-- flagging*
-  - Flag review*
+- editing of proposals
+- versioning of proposals*
+- flagging of proposals*
+  - flag review*
 	
 Voting
-- start voting round 
+- a way to start voting rounds 
   - Time-bound (fixed-length) & phased
-- wire smart contract
-- end voting (time/percentage of users)
-	
-Funding
+- smart contract to handle trustless voting
+- a way to end voting
+  - time/percentage of users
+
+Funding*
 - start funding*
 - wire funding smart contract*
 
-Documentation
-- End User
-- Developer
+### Documentation
+- For End User (in App)
+- For Developer (Docs)
 - Click-Dummy of FULL workflow*
-
-Define USP
-
+- Defined USP
 ~~~
-* scope extra, might not be reached
+* = scope extra, might not be reached
