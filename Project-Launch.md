@@ -5,6 +5,9 @@
 - Added support for Arweave and tried out saving into a blockweave
 - Added a client leveraging TypeScript, React and Tailwind
 - Added a server leveraging PostgreSQL, Express, Node, Arweave
+- Basic DB for proposals, votes, proposal versioning, flags, user authentication
+- Basic API for proposals, flags, user authentication
+- Basic Frontend for proposals, proposal creation and voting as well as stubs for profile, funding and funded project overview
 
 ## Scope for Project Launch
 
