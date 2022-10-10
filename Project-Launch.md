@@ -66,6 +66,5 @@ Funding*
 - For Developer (Docs)
 - Defined USP
 - Click-Dummy of FULL workflow including fully out of scope future options*
-- Defined USP
 ~~~
 * = scope extra, might not be reached
