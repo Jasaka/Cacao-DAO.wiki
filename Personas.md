@@ -1,4 +1,4 @@
-## Contributer 
+## Contributor 
 
 The typical contributor is aged 16-55 and feels comfortable on the net. They are well-informed about current events and issues. Generally, they are more likely to be between the left and libertarian polit-ical spectrum than the further right. Contributors are more likely to come from a social environment where their contemporaries are also involved in society. They have ample amounts of free time to fill with meaningful work and leisure and are most likely middle- or upper-class individuals.
 
