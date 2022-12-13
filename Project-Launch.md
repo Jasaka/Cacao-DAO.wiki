@@ -1,4 +1,4 @@
-# Scope
+# Scope (Pre-Project)
 
 ## Already accomplished during Project Make 2
 - Tried out Ganache as Ethereum testenv provider
