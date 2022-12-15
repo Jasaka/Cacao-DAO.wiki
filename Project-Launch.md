@@ -83,7 +83,7 @@ A _Voting Cycle_ bundles multiple proposals together and has 2 active phases whi
 1. _Collecting Proposals_: This phase is automatically triggered when a new proposal is submitted with the absence of an active cycle. It enables proposal submissions from authenticated users. This length of this phase is extended until a minimum threshold of proposal is reached.
 2. _Active voting_: Proposal submissions are disabled and user are allowed to cast votes towards all proposals within the current cycle. 
 
-Check our FAQ for further information on Quadratic Voting.
+Check our [FAQ](https://github.com/Jasaka/Cacao-DAO/wiki/FAQ-Quadratic-Voting) for further information on Quadratic Voting.
 
 ## Technical Setup
 - Client/Server built with Next.js
