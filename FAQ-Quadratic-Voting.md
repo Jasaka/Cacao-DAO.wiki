@@ -63,3 +63,5 @@
 **Frage:** Wie wird mit Sybil Attacks umgegangen (der Erstellung von Fake Profilen um einen Vorteil bei Abstimmungen zu haben)?
 
 **Antwort:** anti-sybil identification software required! -> In unserem Fall Identifikation und Kontoerstellung ausschließlich mit Matrikelnummer. Dadurch sind Doppelungen ausgeschlossen!
+
+Für weitere Details, siehe [diese Seite](https://wtfisqf.com/?grant=&grant=&grant=&grant=&match=1000).
