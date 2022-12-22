@@ -1,6 +1,6 @@
 # Scope (Pre-Project)
 
-## Already accomplished during Project Make 2
+## Already accomplished during Iteration 1 (Project Make 2)
 - Tried out Ganache as Ethereum testenv provider
 - Added support for Arweave and tried out saving into a blockweave
 - Added a client leveraging TypeScript, React and Tailwind
