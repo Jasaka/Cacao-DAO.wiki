@@ -9,13 +9,13 @@
 - Basic API for proposals, flags, user authentication
 - Basic Frontend for proposals, proposal creation and voting as well as stubs for profile, funding and funded project overview
 
-## Scope for Project Launch
+## Scope for Iteration 2 (Project Launch)
 
 ### Technical Setup
 - Port the Client/Server architecture to Next.js
-- Dockerized 
+- local
   - ethereum Testchain
-  - database with migrations
+  - database with migrations (dockerized)
   - Arweave Testchain if necessary (or 10€ in Arweave)
 
 ### Platform for one fictual dOrg
