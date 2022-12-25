@@ -27,6 +27,7 @@ Start the demo either by using our [Pitchdeck](https://pitch.com/public/dcb88274
 
 > Add these steps if you want to demo a whole set-up process from deployment to usage
 > - For this demo you will need an Alchemy API key, An Ethereum Wallet on any Net you want to deploy to, and an Arweave Wallet, optimally a Railway.app account
+>
 > Prefill the hardhat .env variables
 
 1. Start with an opened terminal in the `hardhat` directory. Deploy the contract.
