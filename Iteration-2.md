@@ -127,3 +127,14 @@ Create an **Ecosystem** for DAOs
 - Enable login for **multiple DAOs**
 - Allow multiple cycles to be run in parallel
 - Enables the bundling of proposals based on aspects like responsibility, domain, team, topic, etc.
+
+***
+# Reflection
+
+## Anthony
+
+## Chris
+
+## Jan
+
+## Michel
