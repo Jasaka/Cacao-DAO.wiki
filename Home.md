@@ -1,5 +1,5 @@
 # Cacao DAO
-![Structural components](https://github.com/Jasaka/Cacao-DAO/blob/main/Resources/Structural%20Components%20Mindmap.jpg)
+![Structural components](https://github.com/Jasaka/Cacao-DAO/blob/main/resources/Structural_Components_Mindmap.jpg)
 
 ## Abstract
 
@@ -18,4 +18,4 @@ A feedback system will incentivize constructive feedback among agents and the co
 
 ## User Roles
 
-![User Roles](https://github.com/Jasaka/Cacao-DAO/blob/main/Resources/User_Role_Mindmap%20.jpg)
+![User Roles](https://github.com/Jasaka/Cacao-DAO/blob/main/resources/User_Role_Mindmap.jpg)
