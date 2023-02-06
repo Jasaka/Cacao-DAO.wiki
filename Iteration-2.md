@@ -135,6 +135,20 @@ Create an **Ecosystem** for DAOs
 
 ## Chris
 
+Im Rückblick auf unsere 8 Wochen Project Launch für CacaoDAO bin ich sehr zufrieden mit unserem erreichten Fortschritt. Es gibt trotzdem verschiedene Erkenntnisse, die aus dem Nachhinein unsere Arbeitsweise verbessert hätten und die hoffentlich für zukünftige Arbeiten hilfreich sein werden. Im Folgenden möchte ich näher auf diese Punkte eingehen:
+
+- Die Recherche über zu verwendende Ressourcen dauerte oft deutlich länger als erwartet. Diese Erfahrung haben wir im Rahmen unseres Projektes mehrfach machen müssen. Gründe hierfür waren zum Beispiel die Neuheit des Blockchain-Feldes, in dem wir uns bewegten, die dazu führte, dass bisher es einerseits wenige Standards und Erfahrungen existieren, auf die wir zurückgreifen hätten können, und dass andererseits Dokumentationen oft schwer zugänglich gestaltet waren. Beim nächsten Mal sollten wir deutlich mehr Zeit für solche Recherchen einplanen oder versuchen, schnellere Entscheidungen zu treffen (allerdings müssten wir dabei in Kauf nehmen, dass wir diese später gegebenenfalls wieder revidieren müssen). Dies würde dazu führen, dass unser Zeitplan nicht allzu oft wieder verworfen werden muss, was in diesem Falle oft zu Frustrationen geführt hatte.
+
+- Oftmals sind wir im Team in Diskussionen abgeschweift, die zu weit weg vom eigentlichen Thema führten. Grund hierfür ist ebenfalls die Neuheit des Feldes, die oft zu sehr interessanten Gesprächen führt, die uns letztendlich konkret für unser Projekt nicht direkt weitergebracht haben. Im Nachhinein wäre es hierfür sicher sinnvoll gewesen, einem Mitglied die Rolle als Moderator zuzuschreiben, das dann dafür zuständig ist, die Gespräche im Rahmen zu halten und somit Zeit zu sparen.
+
+- Gemeinsam an der Hochschule zu arbeiten funktioniert deutlich besser, als alleine von Zuhause. Jedoch sollten wir nächstes Mal gleichzeitig darauf achten, die Mittagspausen nicht zu oft zu stark ausufern und uns weniger durch Kommilitonen ablenken zu lassen. Auch hier hätte eine Rollen-Zuweisung - wie die zuvor beschriebene Moderator-Rolle - hilfreich sein können. 
+
+- Wir hätten stellenweise besser und häufiger absprechen können, wie genau wir einzeln bzw. in Subteams fortfahren, damit unsere Arbeit insgesamt besser synchronisiert abgelaufen wäre. Es gab Phasen, nach welchen wir bemerkt haben, dass wir uns nicht zwangsläufig auf dem gleichen Stand befunden hatten, woraufhin wir erstmal wieder Gespräche führen mussten, um unser Verständnis anzugleichen.
+
+- Vor allem in den ersten vier Wochen von Project Launch hätten wir stärker darauf achten müssen, Pünktlichkeit für unsere Treffen einzuhalten. Meiner Auffassung nach haben wir uns gegenseitig teils negativ beeinflusst, da jeder mal mehr oder weniger spät ankam, was die Motivation zur Pünktlichkeit der anderen nicht unbedingt positiv beeinflusst hatte. Zum Glück konnten wir diesen Aspekt nach einem gemeinsamen Gespräch bereits in der zweiten Hälfte deutlich verbessern.
+
+- Mechanismen zu entwickeln, die “ohne Aufsicht” über Smart Contracts funktionieren sollen, ist eine relativ schwere Angelegenheit. Ein gutes Beispiel hierfür war das von uns angestrebte Flagging von Proposals. Wir haben oft und lange durchgesprochen, wie man diesen Mechanismus so gestalten kann, dass er nicht von Nutzern zu eigenen Zwecken mißbraucht werden kann, gleichzeitig aber auch nicht durch uns als Verwalter überprüft werden muss. Jedoch hat eine vorgeschlagene Lösung für solche Mechanismen meistens wiederum andere Schwachstellen eröffnet, die durch weitere Lösungen hätten behoben werden müssen. Gespräche im Team darüber waren hierbei äußerst sinnvoll, da wir gegenseitig die Schwachstellen in unseren Vorschlägen entdecken und somit zu besseren und sichereren Ergebnissen gelangen konnten.
+
 ## Jan
 
 ## Michel
